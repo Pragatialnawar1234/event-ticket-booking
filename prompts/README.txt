@@ -1,0 +1,1 @@
+AI conversation history requirement: export the complete ChatGPT conversation(s) used for this assessment and place the unedited exports in this folder. This README is not a substitute for the required complete exports. Redact secrets and personal data only.
